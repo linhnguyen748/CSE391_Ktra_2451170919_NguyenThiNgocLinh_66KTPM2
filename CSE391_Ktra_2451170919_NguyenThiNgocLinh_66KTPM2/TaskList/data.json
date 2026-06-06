@@ -28,5 +28,11 @@
     "name": "Clean the house",
     "priority": "Medium",
     "status": "To Do"
+  },
+  {
+    "id": 6,
+    "name": "Complete Javascript",
+    "priority": "Low",
+    "status": "To Do"
   }
 ]
