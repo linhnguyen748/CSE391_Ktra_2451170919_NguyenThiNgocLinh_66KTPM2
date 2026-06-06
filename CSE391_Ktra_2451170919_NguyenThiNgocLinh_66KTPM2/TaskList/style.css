@@ -115,9 +115,10 @@ body {
 }
 
 .priority-btns {
-  display: flex;
+  display: flex ;
   gap: 16px;
 }
+
 
 .modal-footer {
   display: flex;
