@@ -6,7 +6,6 @@
     <title>Task List UI</title>
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     
     <style>
@@ -17,79 +16,68 @@
         }
 
         /* --- CSS CHO PHẦN DANH SÁCH TASK --- */
-        
-        /* Hộp chứa (Container) bên ngoài của danh sách task */
         .task-list-container {
-            background-color: #f3f5f9; /* Màu nền xám xanh nhạt giống thiết kế */
-            border-radius: 1rem;       /* Bo góc tròn nhiều */
-            padding: 2rem;             /* Khoảng cách từ viền vào nội dung bên trong */
-            border: 1px solid #dce1e9; /* Viền mỏng màu xám nhạt */
+            background-color: #f3f5f9; 
+            border-radius: 1rem;       
+            padding: 2rem;             
+            border: 1px solid #dce1e9; 
         }
 
-        /* Nút "Add Task" tùy chỉnh màu tím */
         .btn-purple {
-            background-color: #7b5ff2; /* Mã màu tím chủ đạo */
-            color: white;              /* Chữ màu trắng */
-            font-weight: 500;          /* Độ đậm của chữ vừa phải */
-            border-radius: 0.75rem;    /* Bo góc nút */
-            padding: 0.5rem 1.5rem;    /* Khoảng cách (trên/dưới) và (trái/phải) của chữ so với viền nút */
+            background-color: #7b5ff2; 
+            color: white;              
+            font-weight: 500;          
+            border-radius: 0.75rem;    
+            padding: 0.5rem 1.5rem;    
         }
         
-        /* Hiệu ứng khi hover (di chuột) vào nút màu tím */
         .btn-purple:hover {
-            background-color: #674ae3; /* Đổi màu tím đậm hơn một chút */
+            background-color: #674ae3; 
             color: white;
         }
 
-        /* Thẻ hiển thị từng công việc (Task Item) */
         .task-card {
-            background-color: white;   /* Nền trắng để nổi bật trên nền xám của container */
-            border-radius: 1rem;       /* Bo góc */
-            padding: 1rem 1.5rem;      /* Spacing bên trong */
-            margin-bottom: 1rem;       /* Khoảng cách với task bên dưới (mb) */
-            box-shadow: 0 2px 4px rgba(0,0,0,0.02); /* Đổ bóng cực nhẹ tạo độ nổi 3D */
-            transition: 0.2s;          /* Hiệu ứng chuyển động mượt mà khi tương tác */
+            background-color: white;   
+            border-radius: 1rem;       
+            padding: 1rem 1.5rem;      
+            margin-bottom: 1rem;       
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02); 
+            transition: 0.2s;          
         }
 
-        /* Tiêu đề phụ (VD: chữ "Task", "Priority" màu xám nhỏ phía trên) */
         .label-text {
-            font-size: 0.8rem;         /* Kích thước chữ nhỏ */
-            color: #9ca3af;            /* Màu xám */
-            margin-bottom: 0.2rem;     /* Cách phần tử bên dưới 1 chút */
+            font-size: 0.8rem;         
+            color: #9ca3af;            
+            margin-bottom: 0.2rem;     
         }
 
-        /* Thẻ trạng thái (VD: "To Do", "Done", "In Progress") */
         .status-badge {
-            background-color: #e5e7eb; /* Nền xám nhạt */
-            color: #6b7280;            /* Chữ xám đậm */
+            background-color: #e5e7eb; 
+            color: #6b7280;            
             font-weight: 500;
-            padding: 0.4rem 1rem;      /* Tạo hình dáng dạng viên thuốc (pill) */
-            border-radius: 0.5rem;     /* Bo góc */
+            padding: 0.4rem 1rem;      
+            border-radius: 0.5rem;     
             font-size: 0.85rem;
         }
 
         /* --- CSS CHO PHẦN FORM THÊM TASK --- */
-        
-        /* Hộp chứa form */
         .add-task-container {
             background-color: white;
             border-radius: 0.5rem;
             padding: 1.5rem;
-            border: 1px solid #7b5ff2; /* Viền màu tím xanh theo đúng bản thiết kế */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Đổ bóng để làm nổi bật form */
+            border: 1px solid #7b5ff2; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
         }
 
-        /* Định dạng các nút chọn Mức độ ưu tiên (Priority) */
         .btn-priority {
-            border-radius: 0.5rem;     /* Bo góc mềm mại */
+            border-radius: 0.5rem;     
             padding: 0.4rem 1.5rem;
             font-weight: 500;
             font-size: 0.9rem;
         }
         
-        /* Hiệu ứng con trỏ chuột cho các icon tương tác (sửa, xóa, đóng) */
         .icon-action {
-            cursor: pointer; /* Biến con trỏ chuột thành hình bàn tay */
+            cursor: pointer; 
             font-size: 1.2rem;
         }
     </style>
@@ -103,27 +91,29 @@
         <div class="d-flex justify-content-between align-items-center mb-4">
             <h2 class="fw-bold m-0" style="color: #111827;">Task List</h2>
             <button class="btn btn-purple">
-                <i class="bi bi-plus-lg"></i> Add Task </button>
+                <i class="bi bi-plus-lg"></i> Add Task 
+            </button>
         </div>
 
         <div class="task-card d-flex align-items-center justify-content-between">
             <div style="width: 30%;">
                 <div class="label-text">Task</div>
-                <div class="fw-medium">Go to gym</div> </div>
-            
+                <div class="fw-medium">Go to gym</div> 
+            </div>
             <div style="width: 20%;">
                 <div class="label-text">Priority</div>
-                <div class="text-danger fw-bold fs-6">High</div> </div>
-            
+                <div class="text-danger fw-bold fs-6">High</div> 
+            </div>
             <div style="width: 20%; text-align: center;">
                 <span class="status-badge">To Do</span>
             </div>
-            
             <div style="width: 10%; text-align: center;">
-                <i class="bi bi-circle text-muted fs-4"></i> </div>
-            
+                <i class="bi bi-circle text-muted fs-4"></i> 
+            </div>
             <div style="width: 15%; text-align: right;">
-                <i class="bi bi-pencil-square icon-action text-dark me-2"></i> <i class="bi bi-trash icon-action text-danger"></i> </div>
+                <i class="bi bi-pencil-square icon-action text-dark me-2"></i> 
+                <i class="bi bi-trash icon-action text-danger"></i> 
+            </div>
         </div>
 
         <div class="task-card d-flex align-items-center justify-content-between">
@@ -133,7 +123,8 @@
             </div>
             <div style="width: 20%;">
                 <div class="label-text">Priority</div>
-                <div class="text-success fw-bold fs-6">Low</div> </div>
+                <div class="text-success fw-bold fs-6">Low</div> 
+            </div>
             <div style="width: 20%; text-align: center;">
                 <span class="status-badge">Done</span>
             </div>
@@ -153,7 +144,8 @@
             </div>
             <div style="width: 20%;">
                 <div class="label-text">Priority</div>
-                <div class="text-warning fw-bold fs-6">Medium</div> </div>
+                <div class="text-warning fw-bold fs-6">Medium</div> 
+            </div>
             <div style="width: 20%; text-align: center;">
                 <span class="status-badge">In Progress</span>
             </div>
@@ -167,12 +159,12 @@
         </div>
     </div>
 
-
     <div class="add-task-container">
         
         <div class="d-flex justify-content-between align-items-center mb-3">
             <h4 class="fw-bold m-0" style="color: #111827;">Add Task</h4>
-            <i class="bi bi-x-lg icon-action"></i> </div>
+            <i class="bi bi-x-lg icon-action"></i> 
+        </div>
 
         <div class="mb-3">
             <label class="form-label text-muted fw-bold" style="font-size: 0.85rem;">Task</label>
@@ -181,7 +173,6 @@
 
         <div class="mb-4">
             <label class="form-label text-muted fw-bold d-block" style="font-size: 0.85rem;">Priority</label>
-            
             <div class="d-flex gap-2">
                 <button type="button" class="btn btn-outline-danger btn-priority">High</button>
                 <button type="button" class="btn btn-outline-warning btn-priority text-warning">Medium</button>
@@ -197,5 +188,89 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Lấy các phần tử trên giao diện
+        const taskInput = document.querySelector('.add-task-container input'); 
+        const addBtn = document.querySelector('.add-task-container .text-end button'); 
+        const taskListContainer = document.querySelector('.task-list-container'); 
+        const priorityBtns = document.querySelectorAll('.btn-priority'); 
+        
+        let selectedPriority = 'Low'; // Mặc định là Low
+
+        // Xử lý sự kiện khi bấm chọn nút Priority (High, Medium, Low)
+        priorityBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Reset giao diện tất cả các nút về dạng outline (chưa chọn)
+                priorityBtns[0].className = 'btn btn-outline-danger btn-priority';
+                priorityBtns[1].className = 'btn btn-outline-warning btn-priority text-warning';
+                priorityBtns[2].className = 'btn btn-outline-success btn-priority';
+
+                // Đổi màu cho nút đang được bấm (active)
+                selectedPriority = this.innerText;
+                if (selectedPriority === 'High') this.className = 'btn btn-danger btn-priority';
+                if (selectedPriority === 'Medium') this.className = 'btn btn-warning btn-priority text-white';
+                if (selectedPriority === 'Low') this.className = 'btn btn-success btn-priority';
+            });
+        });
+
+        // Xử lý sự kiện khi bấm nút "Add"
+        addBtn.addEventListener('click', function() {
+            // Lấy nội dung ô input và xóa khoảng trắng 2 đầu
+            const taskName = taskInput.value.trim();
+
+            // Validate dữ liệu: Không để trống
+            if (taskName === '') {
+                alert('Vui lòng nhập tên công việc!');
+                taskInput.focus();
+                return;
+            }
+
+            // Validate dữ liệu: Không quá 100 ký tự
+            if (taskName.length > 100) {
+                alert(`Tên công việc không được vượt quá 100 ký tự! (Hiện tại: ${taskName.length})`);
+                taskInput.focus();
+                return;
+            }
+
+            // Chọn màu chữ tương ứng cho Priority
+            let priorityColorClass = '';
+            if (selectedPriority === 'High') priorityColorClass = 'text-danger';
+            else if (selectedPriority === 'Medium') priorityColorClass = 'text-warning';
+            else priorityColorClass = 'text-success';
+
+            // Tạo đoạn HTML cho Task mới
+            const newTaskHTML = `
+                <div class="task-card d-flex align-items-center justify-content-between">
+                    <div style="width: 30%;">
+                        <div class="label-text">Task</div>
+                        <div class="fw-medium">${taskName}</div>
+                    </div>
+                    <div style="width: 20%;">
+                        <div class="label-text">Priority</div>
+                        <div class="${priorityColorClass} fw-bold fs-6">${selectedPriority}</div>
+                    </div>
+                    <div style="width: 20%; text-align: center;">
+                        <span class="status-badge">To Do</span>
+                    </div>
+                    <div style="width: 10%; text-align: center;">
+                        <i class="bi bi-circle text-muted fs-4"></i>
+                    </div>
+                    <div style="width: 15%; text-align: right;">
+                        <i class="bi bi-pencil-square icon-action text-dark me-2"></i>
+                        <i class="bi bi-trash icon-action text-danger"></i>
+                    </div>
+                </div>
+            `;
+
+            // Thêm Task mới vào cuối danh sách hiện tại
+            taskListContainer.insertAdjacentHTML('beforeend', newTaskHTML);
+
+            // Xóa rỗng ô nhập liệu sau khi thêm xong để tiện nhập task tiếp theo
+            taskInput.value = '';
+        });
+    });
+</script>
 </body>
 </html>
